@@ -4,7 +4,7 @@ CVPR 2026 Paper "MER-Tracker: Towards High-Speed 3D Point Tracking via Multi-Vie
 
 # Kubric Data Generation
 
-[This document](https://github.com/changyq12/MER-Tracker/tree/main/data_generation/kubric) describes the full Kubric-based dataset generation pipeline used in this repository.
+[data_generation/kubric](https://github.com/changyq12/MER-Tracker/tree/main/data_generation/kubric) describes the full Kubric-based dataset generation pipeline used in this repository.
 
 The intended workflow is:
 
