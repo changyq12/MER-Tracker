@@ -194,6 +194,10 @@ The DVS conversion scripts expect:
 - a local `v2e.py`
 - `SuperSloMo39.ckpt`
 
+For setting up the `v2e` Conda environment, refer to the official repository:
+
+- https://github.com/SensorsINI/v2e
+
 Default paths used by the scripts:
 
 ```bash
