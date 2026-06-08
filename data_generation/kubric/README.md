@@ -11,7 +11,6 @@ The intended workflow is:
 Important:
 
 - This directory is only for generating the Kubric dataset and its DVS annotations.
-- The DVS scripts here are not model-side DVS preprocessing code.
 
 ## Upstream Reference
 
